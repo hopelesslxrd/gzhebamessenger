@@ -1,0 +1,87 @@
+/* style.css */
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    max-width: 600px;
+    height: 95vh;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+#messages {
+    list-style-type: none;
+    margin: 0;
+    padding: 20px;
+    flex-grow: 1;
+    overflow-y: auto; /* Включаем прокрутку */
+}
+
+#messages li {
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 18px;
+    max-width: 75%;
+    word-wrap: break-word; /* Перенос длинных слов */
+}
+
+#messages li:nth-child(odd) {
+    background: #e9e9eb;
+    align-self: flex-start; /* Не работает в <ul>, но для идеи */
+}
+
+#messages li:nth-child(even) {
+    background: #007bff;
+    color: white;
+    margin-left: auto; /* Прижимаем "свои" сообщения вправо */
+}
+
+
+#form {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+#input {
+    border: 1px solid #ddd;
+    padding: 12px;
+    flex-grow: 1;
+    border-radius: 20px;
+    margin-right: 10px;
+    outline: none;
+    font-size: 1rem;
+}
+
+#input:focus {
+    border-color: #007bff;
+}
+
+#form button {
+    background: #007bff;
+    border: none;
+    padding: 0 20px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+#form button:hover {
+    background: #0056b3;
+}
